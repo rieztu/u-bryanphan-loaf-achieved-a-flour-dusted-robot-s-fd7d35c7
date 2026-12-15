@@ -7,7 +7,8 @@
 **Loaf Achieved (Barely)** — an entry for the make.fun bounty
 https://make.fun/bounty/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7
 
-A single-frame picture, drawn procedurally with PIL: a small earnest
+A single-frame picture, drawn procedurally with a hand-written
+standard-library-only rasterizer (no PIL, no numpy): a small earnest
 kitchen robot has clearly lost its war with a flour sack — apron,
 face and crooked chef hat are dusted white, a handprint is slapped
 across the apron, and a drift of spilled flour trails from the tipped
@@ -26,7 +27,8 @@ python3 main.py
 Writes one 1200×900 PNG to `$MAKEFUN_OUTPUT_DIR/entry.png`
 (or `/output/entry.png` when the variable is unset). The drawing is
 seeded and deterministic: two runs produce byte-identical output.
-Requires Pillow (`pip install pillow`).
+No third-party packages: Python 3 standard library only
+(own scanline rasterizer, supersampling, PNG via zlib/struct).
 
 ---
 
